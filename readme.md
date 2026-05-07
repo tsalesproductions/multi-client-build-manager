@@ -46,12 +46,12 @@ O output é gerado em `assets/` com uma pasta por cliente:
 
 ```
 assets/
-  mgu/
-    mgu.min.css
-    mgu.min.js
-  swarp/
-    swarp.min.css
-    swarp.min.js
+  client1/
+    client1.min.css
+    client1.min.js
+  client1/
+    client1.min.css
+    client1.min.js
 ```
 
 ## Watch
